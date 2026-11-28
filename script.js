@@ -75,10 +75,16 @@ let searchQuery = "";
 let selectedDrink = drinks[0];
 let selectedSize = "Medium";
 let cartNeedsSeed = false;
+let statusTimeout;
 
 function announce(message) {
+  window.clearTimeout(statusTimeout);
   statusMessage.textContent = message;
   statusMessage.hidden = false;
+  statusTimeout = window.setTimeout(() => {
+    statusMessage.hidden = true;
+    statusMessage.textContent = "";
+  }, 2000);
 }
 
 function findDrink(id) {
@@ -245,6 +251,7 @@ function addToCart(drink, options) {
   else cart.push({ drinkId: drink.id, options, quantity: 1 });
   persistCart();
   renderCart();
+  announce(`${drink.name} added to cart.`);
 }
 
 function changeQuantity(drinkId, options, adjustment, action) {

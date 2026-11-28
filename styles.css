@@ -809,8 +809,11 @@ input:focus-visible {
 
 .app-status:not([hidden]) {
   position: fixed;
-  z-index: 3;
-  bottom: calc(var(--bottom-nav-height) + var(--spacing-md));
+  z-index: 4;
+  bottom: calc(
+    max(0px, 100dvh - var(--screen-height)) + var(--bottom-nav-height) +
+      var(--touch-target-size) + var(--spacing-lg) + var(--spacing-lg)
+  );
   left: 50%;
   width: min(calc(100vw - var(--spacing-2xl)), calc(var(--screen-width) - var(--spacing-2xl)));
   padding: var(--spacing-md);
@@ -819,6 +822,7 @@ input:focus-visible {
   background: var(--color-bg-brand);
   color: var(--color-text-on-brand);
   font: var(--text-body-s);
+  pointer-events: none;
   text-align: center;
 }
 

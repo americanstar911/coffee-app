@@ -10,313 +10,159 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <main class="screen route route--active" id="home" data-node-id="4:2">
-      <section class="content" data-node-id="4:3">
-        <header class="header" data-node-id="4:4">
-          <p class="eyebrow" data-node-id="4:5">Good morning</p>
-          <h1 data-node-id="4:6">What would you like to drink?</h1>
-        </header>
+    <main class="app-frame" id="app">
+      <section class="view view--active home-view" id="home" aria-label="Home">
+        <div class="home-content">
+          <header class="home-header">
+            <p class="home-header__greeting">Good morning</p>
+            <h1>What would you like to drink?</h1>
+          </header>
 
-        <label class="search-field" data-node-id="3:2">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="11" cy="11" r="6.25"></circle>
-            <path d="m16 16 4 4"></path>
-          </svg>
-          <input type="search" placeholder="Search coffee, tea, desserts" aria-label="Search drinks" />
-        </label>
+          <label class="search-field">
+            <img src="assets/search.svg" alt="" aria-hidden="true" />
+            <input id="drink-search" type="search" placeholder="Search coffee, tea, desserts" aria-label="Search drinks" />
+          </label>
 
-        <div class="category-chips" data-node-id="4:12" aria-label="Drink categories">
-          <button class="chip chip--selected" type="button" data-node-id="2:17" aria-pressed="true">All</button>
-          <button class="chip" type="button" data-node-id="2:15" aria-pressed="false">Coffee</button>
-          <button class="chip" type="button" aria-pressed="false">Tea</button>
-          <button class="chip" type="button" aria-pressed="false">Dessert</button>
-        </div>
-
-        <h2 class="section-title">Popular</h2>
-
-        <div class="drink-grid" data-node-id="4:22">
-          <article class="drink-card" data-node-id="3:7">
-            <div class="drink-card__image" data-node-id="3:8">
-              <svg viewBox="0 0 24 24" aria-label="Coffee cup" role="img">
-                <path d="M4 8.5h12v5.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8.5Z"></path>
-                <path d="M16 10h1.5a3.5 3.5 0 0 1 0 7H16"></path>
-                <path d="M8 5v1.5M12 5v1.5M6 21h12"></path>
-              </svg>
-            </div>
-            <h3>Cappuccino</h3>
-            <p class="drink-card__description">Espresso, steamed milk</p>
-            <div class="drink-card__footer">
-              <strong>$4.50</strong>
-              <button class="add-button" type="button" aria-label="Add Cappuccino">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
-              </button>
-            </div>
-          </article>
-
-          <article class="drink-card">
-            <div class="drink-card__image">
-              <svg viewBox="0 0 24 24" aria-label="Coffee cup" role="img">
-                <path d="M4 8.5h12v5.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8.5Z"></path>
-                <path d="M16 10h1.5a3.5 3.5 0 0 1 0 7H16"></path>
-                <path d="M8 5v1.5M12 5v1.5M6 21h12"></path>
-              </svg>
-            </div>
-            <h3>Flat White</h3>
-            <p class="drink-card__description">Double shot, silky milk</p>
-            <div class="drink-card__footer">
-              <strong>$4.80</strong>
-              <button class="add-button" type="button" aria-label="Add Flat White">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
-              </button>
-            </div>
-          </article>
-
-          <article class="drink-card">
-            <div class="drink-card__image">
-              <svg viewBox="0 0 24 24" aria-label="Coffee cup" role="img">
-                <path d="M4 8.5h12v5.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8.5Z"></path>
-                <path d="M16 10h1.5a3.5 3.5 0 0 1 0 7H16"></path>
-                <path d="M8 5v1.5M12 5v1.5M6 21h12"></path>
-              </svg>
-            </div>
-            <h3>Matcha Latte</h3>
-            <p class="drink-card__description">Ceremonial matcha, oat milk</p>
-            <div class="drink-card__footer">
-              <strong>$5.20</strong>
-              <button class="add-button" type="button" aria-label="Add Matcha Latte">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
-              </button>
-            </div>
-          </article>
-
-          <article class="drink-card">
-            <div class="drink-card__image">
-              <svg viewBox="0 0 24 24" aria-label="Coffee cup" role="img">
-                <path d="M4 8.5h12v5.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8.5Z"></path>
-                <path d="M16 10h1.5a3.5 3.5 0 0 1 0 7H16"></path>
-                <path d="M8 5v1.5M12 5v1.5M6 21h12"></path>
-              </svg>
-            </div>
-            <h3>Cold Brew</h3>
-            <p class="drink-card__description">18h steeped, over ice</p>
-            <div class="drink-card__footer">
-              <strong>$4.20</strong>
-              <button class="add-button" type="button" aria-label="Add Cold Brew">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
-              </button>
-            </div>
-          </article>
+          <div class="category-list" id="category-list" role="group" aria-label="Drink categories"></div>
+          <h2 class="section-title">Popular</h2>
+          <div class="drink-grid" id="drink-grid" aria-label="Popular drinks"></div>
+          <p class="empty-message" id="no-drinks" role="status" hidden>No drinks found</p>
         </div>
       </section>
 
-      <nav class="bottom-nav" data-node-id="3:28" aria-label="Primary navigation">
-        <button class="nav-item nav-item--active" type="button" aria-current="page" data-node-id="3:29" data-route="home">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M3 11.5 12 4l9 7.5"></path>
-            <path d="M5.5 10v10h13V10M9.5 20v-6h5v6"></path>
-          </svg>
-          <span>Home</span>
-        </button>
-        <button class="nav-item" type="button" data-node-id="3:33" data-route="cart">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M5 8h14l-1 12H6L5 8Z"></path>
-            <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
-            <path d="M9 13h6"></path>
-          </svg>
-          <span>Cart</span>
-        </button>
-        <button class="nav-item" type="button" data-node-id="3:38">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="8" r="4"></circle>
-            <path d="M5 21a7 7 0 0 1 14 0"></path>
-          </svg>
-          <span>Profile</span>
-        </button>
-      </nav>
-    </main>
-
-    <main class="screen route" id="product" data-node-id="4:84">
-      <section class="product-detail">
-        <div class="product-detail__hero" data-node-id="4:85">
-          <svg viewBox="0 0 24 24" aria-label="Coffee cup" role="img">
-            <path d="M4 8.5h12v5.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8.5Z"></path>
-            <path d="M16 10h1.5a3.5 3.5 0 0 1 0 7H16"></path>
-            <path d="M8 5v1.5M12 5v1.5M6 21h12"></path>
-          </svg>
-        </div>
-        <div class="product-detail__content" data-node-id="4:88">
-          <div class="product-detail__info" data-node-id="4:89">
-            <div class="product-detail__title-row" data-node-id="4:90">
-              <h1 data-node-id="4:91">Cappuccino</h1>
-              <strong data-node-id="4:92">$4.50</strong>
+      <section class="view product-view" id="product" aria-label="Product detail" hidden>
+        <img class="product-hero" id="product-image" src="assets/cappuccino.png" alt="Cappuccino with latte art in a white cup" />
+        <div class="product-content">
+          <div class="product-info">
+            <div class="product-title-row">
+              <h1 id="product-name">Cappuccino</h1>
+              <strong id="product-price">$4.50</strong>
             </div>
-            <p class="product-detail__description" data-node-id="4:93">
+            <p class="product-description" id="product-description">
               A classic Italian espresso topped with a thick layer of steamed milk foam. Smooth, rich and perfectly balanced.
             </p>
-            <p class="product-detail__size-label" data-node-id="4:94">Size</p>
-            <div class="size-chips" data-node-id="4:95" aria-label="Drink size">
-              <button class="chip" type="button" aria-pressed="false">Small</button>
-              <button class="chip chip--selected" type="button" aria-pressed="true">Medium</button>
-              <button class="chip" type="button" aria-pressed="false">Large</button>
+            <h2 class="product-size-heading">Size</h2>
+            <div class="size-list" id="size-list" role="group" aria-label="Choose a size"></div>
+          </div>
+          <div class="product-actions" id="product-actions"></div>
+        </div>
+      </section>
+
+      <section class="view cart-view" id="cart" aria-label="Shopping cart" hidden>
+        <div class="cart-content">
+          <div class="cart-list-section">
+            <h1>Your cart</h1>
+            <div class="cart-items" id="cart-items" aria-label="Items in your cart"></div>
+            <p class="cart-empty empty-message" id="cart-empty" role="status" hidden>Your cart is empty</p>
+            <div class="order-summary" id="order-summary" aria-label="Order summary">
+              <div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></div>
+              <div class="summary-row"><span>Delivery</span><strong id="cart-delivery">$2.00</strong></div>
+              <div class="summary-row summary-row--total"><span>Total</span><strong id="cart-total">$2.00</strong></div>
             </div>
           </div>
-          <div class="product-detail__actions" data-node-id="4:102">
-            <button class="primary-button" type="button" data-route="cart">Add to cart</button>
-            <button class="secondary-button" type="button">Customize</button>
-          </div>
+          <div id="cart-actions"></div>
         </div>
       </section>
-    </main>
 
-    <main class="screen route" id="cart" data-node-id="4:107">
-      <section class="cart-content" data-node-id="4:108">
-        <div class="cart-list-section" data-node-id="4:109">
-          <h1 data-node-id="4:110">Your cart</h1>
-          <div class="cart-items" data-node-id="4:111">
-            <article class="cart-item" data-node-id="3:18">
-              <div class="cart-item__thumbnail">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M4 8.5h12v5.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8.5Z"></path>
-                  <path d="M16 10h1.5a3.5 3.5 0 0 1 0 7H16"></path>
-                  <path d="M8 5v1.5M12 5v1.5M6 21h12"></path>
-                </svg>
+      <section class="view profile-view" id="profile" aria-label="Profile" hidden>
+        <div class="profile-content">
+          <div class="profile-main">
+            <h1>Profile</h1>
+            <div class="profile-user">
+              <div class="profile-user__avatar">
+                <img src="assets/profile-avatar.svg" alt="" aria-hidden="true" />
               </div>
-              <div class="cart-item__info">
-                <h2>Cappuccino</h2>
-                <p>Medium, oat milk</p>
+              <div>
+                <h2>Coffee Lover</h2>
+                <p>hello@coffeeapp.com</p>
               </div>
-              <div class="cart-item__price">
-                <strong>$4.50</strong>
-                <span>x1</span>
+            </div>
+            <section class="rewards-card" aria-label="Coffee rewards">
+              <h2>Coffee Rewards</h2>
+              <p>6 of 10 visits completed</p>
+              <div class="rewards-progress" role="progressbar" aria-label="Coffee rewards progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="6">
+                <span></span>
               </div>
-            </article>
-            <article class="cart-item">
-              <div class="cart-item__thumbnail">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M4 8.5h12v5.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8.5Z"></path>
-                  <path d="M16 10h1.5a3.5 3.5 0 0 1 0 7H16"></path>
-                  <path d="M8 5v1.5M12 5v1.5M6 21h12"></path>
-                </svg>
-              </div>
-              <div class="cart-item__info">
-                <h2>Matcha Latte</h2>
-                <p>Large, almond milk</p>
-              </div>
-              <div class="cart-item__price">
-                <strong>$5.20</strong>
-                <span>x2</span>
-              </div>
-            </article>
-            <article class="cart-item">
-              <div class="cart-item__thumbnail">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M4 8.5h12v5.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8.5Z"></path>
-                  <path d="M16 10h1.5a3.5 3.5 0 0 1 0 7H16"></path>
-                  <path d="M8 5v1.5M12 5v1.5M6 21h12"></path>
-                </svg>
-              </div>
-              <div class="cart-item__info">
-                <h2>Cold Brew</h2>
-                <p>Medium, extra ice</p>
-              </div>
-              <div class="cart-item__price">
-                <strong>$4.20</strong>
-                <span>x1</span>
-              </div>
-            </article>
+            </section>
+            <div class="profile-list" id="profile-list" aria-label="Profile settings"></div>
           </div>
-          <div class="order-summary" data-node-id="4:142">
-            <div class="summary-row"><span>Subtotal</span><strong>$18.10</strong></div>
-            <div class="summary-row"><span>Delivery</span><strong>$2.00</strong></div>
-            <div class="summary-row summary-row--total"><span>Total</span><strong>$20.10</strong></div>
-          </div>
+          <button class="button button--secondary profile-logout" type="button" id="logout-button">
+            <span class="button__label">Log out</span>
+          </button>
         </div>
-        <button class="primary-button" type="button">Checkout</button>
       </section>
-      <nav class="bottom-nav" aria-label="Primary navigation">
-        <button class="nav-item" type="button" data-route="home">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M3 11.5 12 4l9 7.5"></path>
-            <path d="M5.5 10v10h13V10M9.5 20v-6h5v6"></path>
-          </svg>
+
+      <p class="app-status" id="app-status" role="status" aria-live="polite" hidden></p>
+
+      <nav class="bottom-nav" id="bottom-nav" aria-label="Primary navigation">
+        <a class="nav-item nav-item--active" href="#home" data-view="home" aria-current="page">
+          <img src="assets/home-active.svg" alt="" aria-hidden="true" />
           <span>Home</span>
-        </button>
-        <button class="nav-item nav-item--active" type="button" aria-current="page">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M5 8h14l-1 12H6L5 8Z"></path>
-            <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
-            <path d="M9 13h6"></path>
-          </svg>
+        </a>
+        <a class="nav-item" href="#cart" data-view="cart">
+          <img src="assets/cart-inactive.svg" alt="" aria-hidden="true" />
           <span>Cart</span>
-        </button>
-        <button class="nav-item" type="button">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="8" r="4"></circle>
-            <path d="M5 21a7 7 0 0 1 14 0"></path>
-          </svg>
+        </a>
+        <a class="nav-item" href="#profile" data-view="profile">
+          <img src="assets/profile.svg" alt="" aria-hidden="true" />
           <span>Profile</span>
-        </button>
+        </a>
       </nav>
     </main>
 
-    <script>
-      document.querySelectorAll(".chip").forEach((chip) => {
-        chip.addEventListener("click", () => {
-          document.querySelectorAll(".chip").forEach((item) => {
-            item.classList.remove("chip--selected");
-            item.setAttribute("aria-pressed", "false");
-          });
-          chip.classList.add("chip--selected");
-          chip.setAttribute("aria-pressed", "true");
-        });
-      });
+    <template id="chip-template">
+      <button class="chip" type="button" aria-pressed="false"><span class="chip__label"></span></button>
+    </template>
 
-      document.querySelectorAll(".nav-item").forEach((item) => {
-        item.addEventListener("click", () => {
-          document.querySelectorAll(".nav-item").forEach((navItem) => {
-            navItem.classList.remove("nav-item--active");
-            navItem.removeAttribute("aria-current");
-          });
-          item.classList.add("nav-item--active");
-          item.setAttribute("aria-current", "page");
-        });
-      });
+    <template id="drink-card-template">
+      <article class="drink-card">
+        <a class="drink-card__link" href="#product">
+          <img class="drink-card__image" alt="" />
+          <h3 class="drink-card__name"></h3>
+          <p class="drink-card__description"></p>
+        </a>
+        <div class="drink-card__footer">
+          <strong class="drink-card__price"></strong>
+          <button class="icon-button" type="button">
+            <img src="assets/plus.svg" alt="" aria-hidden="true" />
+          </button>
+        </div>
+      </article>
+    </template>
 
-      function showRoute(route) {
-        document.querySelectorAll(".route").forEach((page) => {
-          page.classList.toggle("route--active", page.id === route);
-        });
-        window.location.hash = route;
-      }
+    <template id="cart-item-template">
+      <article class="cart-item">
+        <img class="cart-item__thumbnail" alt="" />
+        <div class="cart-item__info">
+          <h2 class="cart-item__name"></h2>
+          <p class="cart-item__options"></p>
+        </div>
+        <div class="cart-item__price">
+          <strong class="cart-item__amount"></strong>
+          <div class="quantity-stepper">
+            <button class="quantity-button quantity-button--decrease" type="button">
+              <img src="assets/minus.svg" alt="" aria-hidden="true" />
+            </button>
+            <span class="cart-item__quantity" aria-live="polite"></span>
+            <button class="quantity-button quantity-button--increase" type="button">
+              <img src="assets/stepper-plus.svg" alt="" aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+      </article>
+    </template>
 
-      document.querySelectorAll("[data-route]").forEach((control) => {
-        control.addEventListener("click", () => showRoute(control.dataset.route));
-      });
+    <template id="profile-row-template">
+      <button class="profile-row" type="button">
+        <span class="profile-row__icon-wrap"><img class="profile-row__icon" alt="" aria-hidden="true" /></span>
+        <span class="profile-row__label"></span>
+        <img class="profile-row__chevron" src="assets/chevron-right.svg" alt="" aria-hidden="true" />
+      </button>
+    </template>
 
-      document.querySelectorAll(".drink-card").forEach((card) => {
-        card.addEventListener("click", (event) => {
-          if (!event.target.closest(".add-button")) showRoute("product");
-        });
-      });
-
-      document.querySelectorAll(".size-chips .chip").forEach((chip) => {
-        chip.addEventListener("click", () => {
-          document.querySelectorAll(".size-chips .chip").forEach((item) => {
-            item.classList.remove("chip--selected");
-            item.setAttribute("aria-pressed", "false");
-          });
-          chip.classList.add("chip--selected");
-          chip.setAttribute("aria-pressed", "true");
-        });
-      });
-
-      const initialRoute = window.location.hash.slice(1);
-      if (["home", "product", "cart"].includes(initialRoute)) showRoute(initialRoute);
-
-      window.addEventListener("hashchange", () => {
-        const route = window.location.hash.slice(1);
-        if (["home", "product", "cart"].includes(route)) showRoute(route);
-      });
-    </script>
+    <template id="button-template">
+      <button class="button" type="button"><span class="button__label"></span></button>
+    </template>
+    <script src="./script.js" defer></script>
   </body>
 </html>
